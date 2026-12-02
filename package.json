@@ -60,13 +60,13 @@
     "prepublishOnly": "npm run lint && npm run typecheck && npm run test"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
-    "@vitest/coverage-v8": "5.1.1",
-    "matterbridge": "3.11.3",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "@types/node": "22.20.7",
+    "@vitest/coverage-v8": "5.1.2",
+    "matterbridge": "3.11.5",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
